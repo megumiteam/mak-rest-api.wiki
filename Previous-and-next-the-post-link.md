@@ -1,5 +1,5 @@
 ```
-GET / posts / <id> / (prev | next)
+GET /posts/<id>/(prev|next)
 ```
 
 ### Returns
