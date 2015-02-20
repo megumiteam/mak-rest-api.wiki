@@ -11,5 +11,5 @@ Request `http://example.com/wp-json/<end point>`
 * [Pickup](https://github.com/megumiteam/mak-rest-api/wiki/Pickup)
 * [Related article](https://github.com/megumiteam/mak-rest-api/wiki/Related-article)
 * [Previous and next the post link](https://github.com/megumiteam/mak-rest-api/wiki/Previous-and-next-the-post-link)
-* TOP slide
-* Categories tab box (Mobile only)
+* [TOP slide](https://github.com/megumiteam/mak-rest-api/wiki/TOP-slide)
+* [Categories tab box (Mobile only)](https://github.com/megumiteam/mak-rest-api/wiki/Categories-tab-box-(Mobile-only))
